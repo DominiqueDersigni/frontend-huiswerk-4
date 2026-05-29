@@ -30,18 +30,112 @@
     box-sizing: border-box;
 }
 
-
 /* ------------------------------- 1. Global Styles -------------------------------- */
 
 
 /* ------------------------------- 2. Typography ----------------------------------- */
 body {
     font-family: 'Roboto', sans-serif;
-    color: var(--color-black)
+    color: var(--color-black);
+    flex-direction: column;
+    height: 100%;
 }
+
 h1, h2, h3, h4, h5, h6 {
     font-family: 'Merriweather', serif;
 }
+
+header {
+    display: flex;
+    flex-direction: column;
+    background: #4845E4;
+    background: linear-gradient(90deg,rgba(72, 69, 228, 1) 0%, rgba(87, 34, 205, 1) 100%);
+    color: white;
+}
+
+.header-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    align-self: center;
+    width: 70%;
+    padding: 60px;
+    gap: 20px;
+    font-size: 14px;
+}
+
+.header-button {
+    display: flex;
+    align-self: center;
+    background-color: var(--color-pink);
+}
+
+
+.nav{
+    display: flex;
+    justify-content: flex-end;
+    list-style-type: none;
+    gap: 8px;
+    height: 100%;
+    width: 100%;
+    padding: 16px;
+    font-size: 12px;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    border: red solid 3px;
+}
+
+.introduction {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+}
+
+.Rolling-stones {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    padding: 16px;
+}
+
+.Variety {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 16px;
+    padding: 16px;
+}
+
+.Worth {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    padding: 16px;
+}
+
+img {
+    width: 100%;
+}
+
+.image-wrapper {
+    flex-basis: 800px;
+    flex-grow: 0;
+    flex-shrink: 1;
+}
+
+.services {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+}
+
 /* ------------------------------- 3. Layout --------------------------------------- */
 
 /* --------------- 3.1 Reusables ----------------------- */

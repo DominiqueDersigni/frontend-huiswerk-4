@@ -2,64 +2,76 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles/styles.css">
     <title>Title</title>
 </head>
 <body>
 
 <header>
 <nav>
-    <ul>
+    <ul class = "nav">
         <li>Case Studies</li>
         <li>Services</li>
         <li>Contact Us</li>
     </ul>
 </nav>
-    <div>
+    <div class = "header-text">
     <h1>Your website is an investment in the success of your business.</h1>
     <p>We are here to help you succeed.</p>
-        <button>LET'S WORK TOGETHER</button>
+        <button class = "header-button">Let's work together</button>
     </div>
 </header>
 
 
 <main>
 <section>
-    <div>
-        <h2>Rekupe is a digital agency in Los Angeles.</h2>
-        <h2>We use strategic UX, SEO optimization and beautiful visual designs to help your business grow.</h2>
-        <h2>We see every project as a fresh opportunity, pushing ourselves to create new digital experiences.</h2>
+    <div class = "introduction">
+        <p>Rekupe is a digital agency in Los Angeles.</p>
+        <p>We use strategic UX, SEO optimization and beautiful visual designs to help your business grow.</p>
+        <p>We see every project as a fresh opportunity, pushing ourselves to create new digital experiences.</p>
         <p>Have a question? Click here to contact us!</p>
     </div>
 </section>
 
 
-<section>
-    <article>
+<section class = "portfolio">
+    <article class = "Rolling-stones">
         <div>
             <h3>Rolling stone</h3>
             <p>You know Rolling Stone. It’s the definitive voice in music, politics and culture. It’s a global icon.</p>
         </div>
-        <div> <img src="assets/work-image-01.jpeg" alt="Picture of work done for Rolling Stones website and magazine"/></div>
+        <div>
+            <span class="image-wrapper">
+             <img src="assets/work-image-01.jpeg" alt="Picture of work done for Rolling Stones website and magazine"/>
+            </span>
+        </div>
     </article>
-    <article>
-        <div> <img src="assets/work-image-02.jpeg" alt="Picture of work done for Variety magazine"/></div>
+    <article class = "Variety">
         <div>
             <h3>Variety</h3>
             <p>Variety is an industry leader for breaking entertainment news, reviews and box office results with archive of content dating back to 1905.</p>
         </div>
+        <div>
+            <span class="image-wrapper">
+            <img src="assets/work-image-02.jpeg" alt="Picture of work done for Variety magazine"/>
+            </span>
+        </div>
     </article>
-    <article>
+    <article class = "Worth">
         <div>
             <h3>Worth</h3>
             <p>A global media platform connecting a community that embraces worth beyond wealth.</p>
         </div>
-        <div> <img src="assets/work-image-03.jpeg" alt="Picture of work done for global media platform"/></div>
+        <div>
+            <span class="image-wrapper">
+            <img src="assets/work-image-03.jpeg" alt="Picture of work done for global media platform"/>
+            </span>
+        </div>
     </article>
 </section>
 
 <section>
-    <div>
+    <div class = "services">
         <article>
             <img src="assets/icon_web-design.svg" alt="icon of web design"/>
             <h4>Web Design</h4>
@@ -103,12 +115,13 @@
                 <input type="text" id="email-field" name="Email"/>
                 <label for="message-field">Message:</label>
                 <input type="text" id="message-field" name="Message"/>
+                <button>Submit</button>
             </form>
         </div>
 </section>
 </main>
 <footer>
-
+<p>Business website opdracht © NOVI Hogeschool 2022</p>
 </footer>
 </body>
 </html>
