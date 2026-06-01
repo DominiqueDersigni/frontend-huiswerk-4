@@ -33,8 +33,6 @@ header {
     background: #4845E4;
     background: linear-gradient(90deg,rgba(72, 69, 228, 1) 0%, rgba(87, 34, 205, 1) 100%);
     color: white;
-    border: 3px solid saddlebrown;
-}
 
 .header-text{
     display: flex;
