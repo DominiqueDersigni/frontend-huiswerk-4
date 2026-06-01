@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --color-purple:       #5722CD;
+    --color-blue:         #4845E4;
+    --color-pink:         #ED4385;
+    --color-black:        #0C0C0C;
+    --color-light-purple: #F2F0FF;
+    --color-light-gray:   #F3F6F9;
+    --color-gray:         #7A7A7A;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--color-black);
+    flex-direction: column;
+    height: 100%;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Merriweather', serif;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    background: #4845E4;
+    background: linear-gradient(90deg, rgba(72, 69, 228, 1) 0%, rgba(87, 34, 205, 1) 100%);
+    color: white;
+}
+
+.header-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    align-self: center;
+    padding: 60px;
+    gap: 25px;
+    font-size: 16px;
+}
+
+.header-button {
+    display: flex;
+    align-self: center;
+    background-color: var(--color-pink);
+    text-transform: uppercase;
+    font-size: 10px;
+    padding: 15px;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    box-shadow: 0px 8px 0px rgba(0, 0, 0, 0.2);
+}
+
+.nav{
+    display: flex;
+    justify-content: flex-end;
+    list-style-type: none;
+    gap: 8px;
+    height: 100%;
+    width: 100%;
+    padding: 20px;
+    font-size: 12px;
+}
+
+.introduction-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 60px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.introduction-text {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+}
+
+.intro-large {
+    color: var(--color-purple);
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.introduction-text > p {
+    color: var(--color-black);
+    padding: 30px;
+    font-size: 10px;
+}
+
+.portfolio-section{
+    background-color: var(--color-light-gray)
+}
+
+.Rolling-stones {
+    display: flex;
+    flex-direction: row;
+    padding: 60px;
+    gap: 60px;
+    align-items: center;
+}
+
+.Variety {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 60px;
+    padding: 60px;
+    align-items: center;
+}
+
+.Worth {
+    display: flex;
+    flex-direction: row;
+    padding: 60px;
+    gap: 60px;
+    align-items: center;
+}
+
+.squiggle-line {
+    width: 10%;
+}
+
+img {
+    width: 100%;
+}
+
+.project-text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.image-wrapper {
+    display: flex;
+    flex-basis: 700px;
+    flex-grow: 0;
+    flex-shrink: 1;
+}
+
+.services {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px;
+}
+
+.services > article{
+    flex-basis: 30%;
+    border: 1px solid var(--color-purple);
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+}
+
+h4 {
+    color: var(--color-purple);
+}
+
+.services > article > p {
+    color: var(--color-gray);
+}
+
+.view-project {
+    text-transform: uppercase;
+    font-size: 10px;
+    color: var(--color-purple);
+    font-weight: 700;
+    background-color: var(--color-light-gray);
+    border: none;
+}
+
+.service-icons {
+    width: 60px;
+}
+
+.form-section {
+    background: #4845E4;
+    background: linear-gradient(90deg,rgba(72, 69, 228, 1) 0%, rgba(87, 34, 205, 1) 100%);
+}
+
+.form-div {
+    display: flex;
+    flex-direction: column;
+    padding: 60px;
+    max-width: 800px;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+h5{
+    color: white;
+    font-size: 26px;
+    align-self: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-div > p {
+    color: white;
+    align-self: center;
+}
+
+textarea {
+    height: 150px;
+}
+
+label {
+    color: white;
+}
+
+.submit-button {
+        display: flex;
+        align-self: center;
+        background-color: var(--color-pink);
+        text-transform: uppercase;
+        font-size: 10px;
+        padding: 15px;
+        border: none;
+        border-radius: 20px;
+        color: white;
+        box-shadow: 0px 8px 0px rgba(0, 0, 0, 0.2);
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 10px;
+    padding: 20px
+}
+
+
+/* ------------------------------- 3. Layout --------------------------------------- */
+
+/* --------------- 3.1 Reusables ----------------------- */
+
+/* --------------- 3.2 Other --------------------------- */
+
+/* ------------------------------- 4. Areas ---------------------------------------- */
+
+/* --------------- 4.1 Header ------------------------- */
+
+/* --------------- 4.2 Introduction ------------------- */
+
+/* ------------------------------- 5. Media Queries -------------------------------- */
